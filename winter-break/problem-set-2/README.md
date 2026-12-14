@@ -1,6 +1,6 @@
 # Winter Break Problem Set
 
-Before you start this problem set, please make sure that you can successfully complete all of the activities from [Workshop 2 - Coding and ESP32](https://bmesbuildteamucla.github.io/workshops/workshop-2--coding-and-esp32/) and [Module 3 - ESP32 Analog, Blood, Spectroscopy](https://docs.google.com/presentation/d/13cWYS6j2SmA5syqL_sD7k9e33I0aW4dQ8fiSdSRAOwg/edit?usp=sharing). The solutions to those activities can be found at the bottom of the page for your reference. Even if you are super confident about these activities, please read through the solutions and make sure you understand everything.
+Before you start this problem set, please make sure that you can successfully complete all of the activities from [Workshop 2 - Coding and ESP32](https://bmesbuildteamucla.github.io/workshops/workshop-2--coding-and-esp32/) and [Module 3 - ESP32 Analog, Blood, Spectroscopy](https://docs.google.com/presentation/d/1WFaPShY2-89bhkYxw1KqZO58eZvMv5hEeR0Ys64i7Gg/edit). The solutions to those activities can be found at the bottom of the page for your reference. Even if you are super confident about these activities, please read through the solutions and make sure you understand everything.
 
 These  problems are more complex than the ones we did in workshop and will help you practice your coding skills with both ESP32 digital and analog. Try your best to use your current knowledge to solve them individually. Do not hesitate to message any of us for help.
 
@@ -72,6 +72,7 @@ Do each problem in a separate TinkerCAD circuit. When you finish,  email [bmes.b
 	Serial.read() // reads incoming serial data
 	Serial.readString() // reads characters from the serial buffer into a String
 	```
+
 <!--  
 ## Solutions:
 * [Problem 1 - Traffic Light](https://bmesbuildteamucla.github.io/winter-break/problem-set-2/problem-1--traffic-light)
