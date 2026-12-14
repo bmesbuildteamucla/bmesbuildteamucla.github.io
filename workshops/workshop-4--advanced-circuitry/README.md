@@ -90,7 +90,7 @@
   - Feel free to make Processing draw or add any shape/color/effects in response to the input from your chosen component 
 -->
 
-<!--
+
 ## Solutions:
 #### Activity 3 - Non-inverting Amplifier
 * Circuit:
