@@ -38,10 +38,9 @@
 * [Workshop 8 - Soldering](https://docs.google.com/presentation/d/1LxKK2tkmN0iIrist5zjIPbm7EwtaUR2ejZ4REucm-NI/edit?usp=sharing){:target="_blank"}
 -->
 
-<!--
 ## Winter Break:
 * [Winter Break Problem Set](https://bmesbuildteamucla.github.io/winter-break/problem-set-2)
--->
+
 <!--
 ## Other Resources:
 * [Pulse Ox Workshop Slides](https://docs.google.com/presentation/d/13jmXClG_r-N-4WmNvx6YzDmx-mO47Yd74tS4BFfrxsE/edit?usp=sharing){:target="_blank"}
